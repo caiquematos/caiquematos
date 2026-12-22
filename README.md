@@ -67,6 +67,7 @@ HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arqui
 | **React Native + Expo** | 🐉 Dragão / Mobile | 2400 | Um código, duas plataformas, voo direto pra loja |
 | **TypeScript** | 🔮 Psíquico | 2300 | Future Sight: revela bugs antes da batalha |
 | **MySQL + Redis** | 🌿 Planta / Suporte | 2200 | Memória de elefante com velocidade de Pikachu |
+| **Encore** | 🔥 Fogo / Backend | 2350 | Microsserviços e APIs com deploy sem drama |
 | **Docker** | 🪨 Pedra | 2000 | “Na minha máquina funciona” — agora funciona na sua também |
 | **IA Generativa** | 🔮 Psíquico / Lendário | ? | Copiloto poderoso; ainda precisa de um treinador humano no comando |
 
@@ -85,6 +86,7 @@ HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arqui
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Encore](https://img.shields.io/badge/Encore-FF6B35?style=for-the-badge)
 ![AI](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge&logo=openai&logoColor=white)
 
 </div>
