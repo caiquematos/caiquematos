@@ -4,7 +4,7 @@
 
 ### Full-stack Developer · Pokémon Trainer · DigiDestined
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FFCB05&center=true&vCenter=true&width=720&lines=Eu+escolho+voc%C3%AA%2C+Laravel!;Digievoluindo+de+dev+j%C3%BAnior+para+arquiteto;Hora+do+duelo%3A+deploy+em+sexta-feira;Treinando+IAs+para+n%C3%A3o+usarem+Splash" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FFCB05&center=true&vCenter=true&width=720&lines=Eu+escolho+voc%C3%AA%2C+Laravel!;Evoluindo+de+dev+pleno+para+s%C3%AAnior+e+arquiteto;Hora+do+duelo%3A+deploy+em+sexta-feira;Treinando+IAs+para+n%C3%A3o+usarem+Splash" alt="Typing SVG" />
 
 [![GitHub followers](https://img.shields.io/github/followers/caiquematos?style=for-the-badge&logo=github&label=Trainers&color=2A75BB)](https://github.com/caiquematos)
 [![Location](https://img.shields.io/badge/Base-Petrolina%2FPE-FFCB05?style=for-the-badge&logo=googlemaps&logoColor=black)](https://github.com/caiquematos)
@@ -29,7 +29,7 @@
 
 <div align="center">
 
-| ⚡ **CAIQUE MATOS** | **Lv. Full-stack** |
+| ⚡ **CAIQUE MATOS** | **Lv. Pleno → Sênior** |
 |---|---|
 | 🎓 Classe | Desenvolvedor Full-stack |
 | 📍 Região | Petrolina/PE · origem: Bahia |
