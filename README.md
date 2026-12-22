@@ -27,16 +27,17 @@
 
 ## 🎴 Trainer Card <img height="56" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" alt="Pikachu" />
 
-```text
-┌──────────────────────────────────────────────────────────────┐
-│  CAIQUE MATOS                              Lv. Full-stack   │
-│  Classe: Desenvolvedor Full-stack                           │
-│  Região: Petrolina/PE · origem: Bahia                        │
-│  Missão atual: evoluir rumo a sênior / arquitetura          │
-│  Fraqueza: deploy na sexta às 17h59                          │
-│  Resistência: café, memes e um bom git revert               │
-└──────────────────────────────────────────────────────────────┘
-```
+<div align="center">
+
+| ⚡ **CAIQUE MATOS** | **Lv. Full-stack** |
+|---|---|
+| 🎓 Classe | Desenvolvedor Full-stack |
+| 📍 Região | Petrolina/PE · origem: Bahia |
+| 🎯 Missão atual | Evoluir rumo a sênior / arquitetura |
+| 💥 Fraqueza | Deploy na sexta às 17h59 |
+| 🛡️ Resistência | Café, memes e um bom `git revert` |
+
+</div>
 
 > _“Um bom dev não foge da batalha. Ele lê o log, entende o tipo do bug e escolhe o ataque certo.”_
 
