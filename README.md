@@ -2,7 +2,7 @@
 
 # ⚡ Caique Matos ⚡
 
-### Full-stack Developer · Pokémon Trainer · Duelist · DigiDestined
+### Full-stack Developer · Pokémon Trainer · DigiDestined
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2600&pause=900&color=FFCB05&center=true&vCenter=true&width=720&lines=Eu+escolho+voc%C3%AA%2C+Laravel!;Digievoluindo+de+dev+j%C3%BAnior+para+arquiteto;Hora+do+duelo%3A+deploy+em+sexta-feira;Treinando+IAs+para+n%C3%A3o+usarem+Splash" alt="Typing SVG" />
 
@@ -25,7 +25,7 @@
 
 </div>
 
-## 🎴 Trainer Card
+## 🎴 Trainer Card <img height="56" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" alt="Pikachu" />
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
@@ -40,7 +40,7 @@
 
 > _“Um bom dev não foge da batalha. Ele lê o log, entende o tipo do bug e escolhe o ataque certo.”_
 
-## 🧬 Linha de digievolução
+## 🧬 Linha de evolução <img height="56" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" alt="Eevee" />
 
 ```text
 HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arquitetura + IA
@@ -49,29 +49,27 @@ HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arqui
 
 <sub>*Ultimate em treinamento com mentoria, OWASP e muita curiosidade. Mega ainda não desbloqueado, mas o save está salvo.</sub>
 
-## 🃏 Meu deck principal
-
-| Carta | Tipo | ATK | Efeito especial |
-|---|---|---:|---|
-| **Laravel** | Backend / PHP | 2800 | Invoca APIs, filas, jobs e regras de negócio sem gastar mana à toa |
-| **React** | Frontend / JS | 2600 | Transforma estado em interface e re-render em feitiço controlado |
-| **React Native + Expo** | Mobile | 2400 | Um código, duas plataformas, zero ritual de invocação |
-| **TypeScript** | Magia de Tipagem | 2300 | Revela bugs antes da fase de batalha |
-| **MySQL + Redis** | Campo / Suporte | 2200 | Memória de elefante com velocidade de Pikachu |
-| **Docker** | Carta Armadilha | 2000 | “Na minha máquina funciona” — agora funciona na sua também |
-| **IA Generativa** | Monstro de Efeito | ? | Copiloto poderoso; ainda precisa de um treinador humano no comando |
-
 <div align="center">
 
-<img width="180" src="https://images.ygoprodeck.com/images/cards/46986414.jpg" alt="Dark Magician" />
-<img width="180" src="https://images.ygoprodeck.com/images/cards/89631139.jpg" alt="Blue-Eyes White Dragon" />
-<img width="180" src="https://images.ygoprodeck.com/images/cards/74677422.jpg" alt="Red-Eyes Black Dragon" />
+<img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/134.gif" alt="Vaporeon" /> <img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/135.gif" alt="Jolteon" /> <img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/136.gif" alt="Flareon" /> <img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/196.gif" alt="Espeon" /> <img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/197.gif" alt="Umbreon" />
 
-<sub>Dark Magician = arquitetura · Blue-Eyes = Laravel em produção · Red-Eyes = deploy de sexta que deu certo</sub>
+<sub>Especialização é igual evolução do Eevee: o caminho muda, a base continua forte.</sub>
 
 </div>
 
-## ⚔️ Party atual
+## 🃏 Minha party principal
+
+| Pokémon da stack | Tipo | Poder | Golpe especial |
+|---|---|---:|---|
+| **Laravel** | ⚡ Elétrico / PHP | 2800 | Thunderbolt de APIs, filas, jobs e regras de negócio |
+| **React** | ✨ Fada / JS | 2600 | Transforma estado em interface com re-render controlado |
+| **React Native + Expo** | 🐉 Dragão / Mobile | 2400 | Um código, duas plataformas, voo direto pra loja |
+| **TypeScript** | 🔮 Psíquico | 2300 | Future Sight: revela bugs antes da batalha |
+| **MySQL + Redis** | 🌿 Planta / Suporte | 2200 | Memória de elefante com velocidade de Pikachu |
+| **Docker** | 🪨 Pedra | 2000 | “Na minha máquina funciona” — agora funciona na sua também |
+| **IA Generativa** | 🔮 Psíquico / Lendário | ? | Copiloto poderoso; ainda precisa de um treinador humano no comando |
+
+## ⚔️ Tipos dominados <img height="64" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" alt="Charizard" />
 
 <div align="center">
 
@@ -90,7 +88,18 @@ HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arqui
 
 </div>
 
-## 🤖 IA na party, mas quem manda é o treinador
+<div align="center">
+
+![Elétrico](https://img.shields.io/badge/%E2%9A%A1%20El%C3%A9trico-Backend%20r%C3%A1pido-F7D02C?style=for-the-badge)
+![Fogo](https://img.shields.io/badge/%F0%9F%94%A5%20Fogo-Deploy%20sem%20medo-EE8130?style=for-the-badge)
+![Psíquico](https://img.shields.io/badge/%F0%9F%94%AE%20Ps%C3%ADquico-Arquitetura%20%2B%20IA-F95587?style=for-the-badge)
+![Dragão](https://img.shields.io/badge/%F0%9F%90%89%20Drag%C3%A3o-Sistemas%20grandes-6F35FC?style=for-the-badge)
+![Fantasma](https://img.shields.io/badge/%F0%9F%91%BB%20Fantasma-Ca%C3%A7a%20a%20bugs-735797?style=for-the-badge)
+![Fada](https://img.shields.io/badge/%E2%9C%A8%20Fada-UX%20que%20encanta-D685AD?style=for-the-badge)
+
+</div>
+
+## 🤖 IA na party, mas quem manda é o treinador <img height="64" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/65.gif" alt="Alakazam" />
 
 ```python
 class Caique:
@@ -106,7 +115,7 @@ class Caique:
 
 Estudo e construo com IA todos os dias — agentes, automações e ferramentas que tiram trabalho repetitivo da frente. Mas código gerado sem revisão é igual a Magikarp usando Splash: faz barulho, não resolve a batalha.
 
-## 🏆 Ginásios em andamento
+## 🏆 Ginásios em andamento <img height="64" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif" alt="Dragonite" />
 
 - 🛡️ **Segurança de aplicações** — OWASP, PortSwigger/Burp e secure SDLC
 - 🏗️ **Arquitetura de software** — decisões que sobrevivem ao próximo sprint
@@ -114,7 +123,7 @@ Estudo e construo com IA todos os dias — agentes, automações e ferramentas q
 - 📱 **Produtos web e mobile** — do banco de dados até a tela do usuário
 - 🚀 **Micro apps** — pequenas ferramentas, valor real, Pix no momento certo
 
-## 📊 Pokédex de contribuições
+## 📊 Pokédex de contribuições <img height="56" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" />
 
 <div align="center">
 
@@ -123,7 +132,7 @@ Estudo e construo com IA todos os dias — agentes, automações e ferramentas q
 
 </div>
 
-## 💬 Fala comigo
+## 💬 Fala comigo <img height="56" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/143.gif" alt="Snorlax" />
 
 - 📍 Petrolina, Pernambuco — Brasil
 - 💼 Full-stack Developer no ecossistema Toolzz
@@ -132,7 +141,9 @@ Estudo e construo com IA todos os dias — agentes, automações e ferramentas q
 
 <div align="center">
 
-### É hora do duelo. Eu escolho você, próximo commit! ⚡
+<img height="72" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/151.gif" alt="Mew" />
+
+### Eu escolho você, próximo commit! ⚡
 
 <sub>README forjado com café, memes e supervisão humana. Nenhum Charizard foi deployado em produção sem testes.</sub>
 
