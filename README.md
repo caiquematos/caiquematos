@@ -14,6 +14,17 @@
 
 ---
 
+<div align="center">
+
+<img height="96" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" alt="Pikachu" />
+<img height="110" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/6.gif" alt="Charizard" />
+<img height="96" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/94.gif" alt="Gengar" />
+<img height="84" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/133.gif" alt="Eevee" />
+
+<sub>Pikachu aprova o commit · Charizard cuida do deploy · Gengar caça bug em produção · Eevee ainda está escolhendo a stack</sub>
+
+</div>
+
 ## 🎴 Trainer Card
 
 ```text
@@ -49,6 +60,16 @@ HTML/CSS  →  JavaScript  →  PHP/Laravel  →  React/React Native  →  Arqui
 | **MySQL + Redis** | Campo / Suporte | 2200 | Memória de elefante com velocidade de Pikachu |
 | **Docker** | Carta Armadilha | 2000 | “Na minha máquina funciona” — agora funciona na sua também |
 | **IA Generativa** | Monstro de Efeito | ? | Copiloto poderoso; ainda precisa de um treinador humano no comando |
+
+<div align="center">
+
+<img width="180" src="https://images.ygoprodeck.com/images/cards/46986414.jpg" alt="Dark Magician" />
+<img width="180" src="https://images.ygoprodeck.com/images/cards/89631139.jpg" alt="Blue-Eyes White Dragon" />
+<img width="180" src="https://images.ygoprodeck.com/images/cards/74677422.jpg" alt="Red-Eyes Black Dragon" />
+
+<sub>Dark Magician = arquitetura · Blue-Eyes = Laravel em produção · Red-Eyes = deploy de sexta que deu certo</sub>
+
+</div>
 
 ## ⚔️ Party atual
 
