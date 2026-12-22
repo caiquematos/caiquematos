@@ -118,6 +118,20 @@ class Caique:
 
 Estudo e construo com IA todos os dias — agentes, automações e ferramentas que tiram trabalho repetitivo da frente. Mas código gerado sem revisão é igual a Magikarp usando Splash: faz barulho, não resolve a batalha.
 
+## 🐋 Time de bots no Orca
+
+Desde dezembro de 2026 estudo orquestração de agentes de IA e monto meu próprio time de bots no **Orca** para executar tasks de desenvolvimento. Ainda em evolução, testando onde a orquestração rende de verdade: dividir tarefas entre agentes, revisar o que cada um entrega e manter o humano como treinador do time.
+
+```text
+        Caique (treinador)
+              │
+   ┌──────────┼──────────┐
+ Work       Coder      Reviewer
+ Git        Tester     Guard
+```
+
+<sub>Seis bots na party, um humano no comando. É assim que se joga.</sub>
+
 ## 🏆 Ginásios em andamento <img height="64" src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/149.gif" alt="Dragonite" />
 
 - 🛡️ **Segurança de aplicações** — OWASP, PortSwigger/Burp e secure SDLC
